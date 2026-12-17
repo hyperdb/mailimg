@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mailimg"
+version = "0.1.0"
+description = "Download images referenced by HTML in email files"
+requires-python = ">=3.10"
+
+[project.scripts]
+mailimg = "mailimg:main"
+
+[project.optional-dependencies]
+exe = ["pyinstaller>=6"]
+
+[tool.setuptools]
+py-modules = ["mailimg"]
